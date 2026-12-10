@@ -12,7 +12,7 @@ const session = require('express-session');
 const flash = require('connect-flash');
 const mongoSanitize = require('express-mongo-sanitize');
 const helmet = require('helmet');
-const MongoStore = require('connect-mongo');
+const { MongoStore } = require('connect-mongo');
 const app = express();
 
 if (process.env.NODE_ENV !== "production"){
