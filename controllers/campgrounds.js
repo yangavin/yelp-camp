@@ -65,7 +65,7 @@ module.exports.editCampground = async (req, res) => {
 }
 
 module.exports.deleteCampground = async (req, res) => {
-    req.campground.deleteOne();
+    await req.campground.deleteOne();
     req.flash('success', 'Successfully deleted campground!');
     res.redirect(`/campgrounds`);
 }

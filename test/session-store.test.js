@@ -2,7 +2,7 @@ const { test } = require('node:test');
 const assert = require('node:assert/strict');
 const { promisify } = require('node:util');
 const { randomUUID } = require('node:crypto');
-const MongoStore = require('connect-mongo');
+const { MongoStore } = require('connect-mongo');
 
 test('encrypted sessions survive a MongoDB save/load round trip', {
     skip: !process.env.TEST_MONGO_URL
